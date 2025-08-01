@@ -2,5 +2,7 @@ a = [list(map(int, input().split())) for _ in range(3)]
 empty = input()
 b = [list(map(int, input().split())) for _ in range(3)]
 
-print(a)
-print(b)
+for i in range(3):
+    for j in range(3):
+        print(a[i][j] * b[i][j], end=" ")
+    print()
