@@ -1,7 +1,7 @@
 n, m = map(int, input().split())
 nums1 = [list(map(int, input().split())) for _ in range(n)]
 nums2 = [list(map(int, input().split())) for _ in range(n)]
-crt = [[1] * n for _ in range(m)]
+crt = [[1] * m for _ in range(n)]
 
 for i in range(n):
     for j in range(m):
