@@ -1,13 +1,13 @@
 M, D = map(int, input().split())
 
 def x(M, D):
-    if M == (1 or 3 or 5 or 7 or 8 or 10 or 12):
+    if M in [1, 3, 5, 7, 8, 10, 12]:
         if 1 <= D <= 31:
             return 'Yes'
-    elif M == 2: 
+    elif M == 2:
         if 1 <= D <= 28:
             return 'Yes'
-    else:
+    elif M in [4, 6, 9, 11]:
         if 1 <= D <= 30:
             return 'Yes'
 
