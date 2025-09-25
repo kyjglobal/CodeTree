@@ -10,9 +10,14 @@ for _ in range(n):
     TF = True
 
     for i in range(len(t)):
+        if len(t) > len(list_s):
+            TF = False
+            break
+
         if t[i] != list_s[i]:
             TF = False
-
+            break
+            
     if TF == True:
         arr.append(s)
 
