@@ -12,6 +12,6 @@ for i in range(n):
     x = Sky(date, day, weather)
     weather_data.append(x)
 
-    if weather_data[i].weather == 'Rain':
-        print(f"{weather_data[i].date} {weather_data[i].day} {weather_data[i].weather}")
-        break
+result = min(weather_data, key=lambda x: (x.weather != 'Rain', x.date))
+
+print(result.date, result.day, result.weather)
