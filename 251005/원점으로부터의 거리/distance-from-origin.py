@@ -11,7 +11,7 @@ for i in range(1, n + 1):
     
     if x < 0:
         x *= -1
-    elif y < 0:
+    if y < 0:
         y *= -1
 
     dots_distance.append(Distance(x + y, i))
