@@ -2,7 +2,7 @@ a, b, c, d = map(int, input().split())
 elapsed_time = 0
 
 while True:
-    if a == 4 and b == 1:
+    if a == c and b == d:
         break
 
     b += 1
