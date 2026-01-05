@@ -1,5 +1,5 @@
 n = int(input())
-x = [0 for _ in range(100)]
+x = [0 for _ in range(101)]
 
 for _ in range(n):
     a, b = map(int, input().split())
