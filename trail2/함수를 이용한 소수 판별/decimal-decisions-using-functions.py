@@ -15,63 +15,6 @@ for i in range(a, b + 1):
 
 print(total_sum)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # a, b = map(int, input().split())
 
 # def x(a, b):
